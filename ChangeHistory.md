@@ -1,4 +1,8 @@
-﻿# 3.12.17 Alpha 4 (28-NOV-2026)
+﻿# 3.12.17 Alpha 5 (29-NOV-2026)
+ - fixed - (forever) issue with restack for items that can go into more than one reagent type bag
+ - fixed - (forever) issue with bank using id -2
+ 
+# 3.12.17 Alpha 4 (28-NOV-2026)
  - fixed - (forever) issue with auction scanning
  - fixed - (forever) game mode now used as realm name
  - fixed - (forever) issue with initial bank bag
