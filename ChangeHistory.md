@@ -1,4 +1,8 @@
-﻿# 3.12.17 Alpha 5 (29-NOV-2026)
+﻿# 3.12.17 Alpha 6 (05-DEC-2026)
+ - fixed - issue with warbank tabs having new tab ids
+ - updated - (retail) toc to 12.1.7
+
+# 3.12.17 Alpha 5 (29-NOV-2026)
  - fixed - (forever) issue with restack for items that can go into more than one reagent type bag
  - fixed - (forever) issue with bank using id -2
  
