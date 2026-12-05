@@ -1,31 +1,21 @@
-﻿# 3.12.17 Alpha 6 (05-DEC-2026)
- - fixed - issue with warbank tabs having new tab ids
- - updated - (retail) toc to 12.1.7
-
-# 3.12.17 Alpha 5 (29-NOV-2026)
+﻿# 3.12.18 (06-DEC-2026)
+ - fixed - (retail) issue with warbank tabs having new ids
  - fixed - (forever) issue with restack for items that can go into more than one reagent type bag
  - fixed - (forever) issue with bank using id -2
- 
-# 3.12.17 Alpha 4 (28-NOV-2026)
  - fixed - (forever) issue with auction scanning
  - fixed - (forever) game mode now used as realm name
  - fixed - (forever) issue with initial bank bag
- - fixed - issue with accounts data not refreshing in config options
-
-# 3.12.17 Alpha 3 (21-NOV-2026)
  - fixed - (forever) included guild bank workaround
  - fixed - (forever) keyring location id
-
-# 3.12.17 Alpha 2 (08-NOV-2026)
- - fixed - issue with shared media registration when the file does not exist
  - fixed - (forever) issue with bank moneyframe
- 
-# 3.12.17 Alpha 1 (07-NOV-2026)
- - fixed - issue with paragon alerts not generating for renown factions
- - fixed - issue with empty slot border colour config options
  - fixed - (forever) issue with empty slot border colour when a non-generic reagent type bag is in the reagent bag slot
  - fixed - (forever) issue with restack when a non-generic reagent type bag is in the reagent bag slot
+ - fixed - issue with accounts data not refreshing in config options
+ - fixed - issue with shared media registration when the file does not exist
+ - fixed - issue with paragon alerts not generating for renown factions
+ - fixed - issue with empty slot border colour config options
  - changed - LDB currency menu options are now coloured differently between only one of text or tooltip (blue), or both (green), so that its easier to see which ones have been partially enabled
+ - updated - (retail) toc to 12.1.7
 
 # known issues post 11.2
  - without reagent or profession bags in the bank a restack wont transfer new stacks of reageants or profession items - potential workaround will be to look for tabs that have been assigned 'reagents' and treat those the same way the reagent bank was previously

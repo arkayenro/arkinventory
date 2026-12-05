@@ -1,4 +1,23 @@
-﻿# 3.12.17 (17-OCT-2026)
+﻿# 3.12.18 (06-DEC-2026)
+ - fixed - (retail) issue with warbank tabs having new ids
+ - fixed - (forever) issue with restack for items that can go into more than one reagent type bag
+ - fixed - (forever) issue with bank using id -2
+ - fixed - (forever) issue with auction scanning
+ - fixed - (forever) game mode now used as realm name
+ - fixed - (forever) issue with initial bank bag
+ - fixed - (forever) included guild bank workaround
+ - fixed - (forever) keyring location id
+ - fixed - (forever) issue with bank moneyframe
+ - fixed - (forever) issue with empty slot border colour when a non-generic reagent type bag is in the reagent bag slot
+ - fixed - (forever) issue with restack when a non-generic reagent type bag is in the reagent bag slot
+ - fixed - issue with accounts data not refreshing in config options
+ - fixed - issue with shared media registration when the file does not exist
+ - fixed - issue with paragon alerts not generating for renown factions
+ - fixed - issue with empty slot border colour config options
+ - changed - LDB currency menu options are now coloured differently between only one of text or tooltip (blue), or both (green), so that its easier to see which ones have been partially enabled
+ - updated - (retail) toc to 12.1.7
+
+# 3.12.17 (17-OCT-2026)
  - updated - (retail) toc to 12.1.5
  - updated - (forever) toc to 1.60.01
  - updated - packager (supports forever)
