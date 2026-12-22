@@ -1,4 +1,4 @@
-﻿# 3.12.18 Alpha 1 (xx-DEC-2026)
+﻿# 3.12.18 Alpha 1 (22-DEC-2026)
  - fixed - issue with guild bank log info tab output due to RecentTimeDate
 
 # known issues post 11.2
