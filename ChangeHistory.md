@@ -1,5 +1,8 @@
-﻿# 3.12.18 Alpha 1 (22-DEC-2026)
- - fixed - issue with guild bank log info tab output due to RecentTimeDate
+﻿# 3.12.18 Alpha 2 (xx-DEC-2026)
+ - fixed - (forever) issue with keyring
+
+# 3.12.18 Alpha 1 (22-DEC-2026)
+ - fixed - issue with guild bank log info tab output
 
 # known issues post 11.2
  - without reagent or profession bags in the bank a restack wont transfer new stacks of reageants or profession items - potential workaround will be to look for tabs that have been assigned 'reagents' and treat those the same way the reagent bank was previously
