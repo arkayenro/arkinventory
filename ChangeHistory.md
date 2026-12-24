@@ -1,4 +1,4 @@
-﻿# 3.12.18 Alpha 2 (xx-DEC-2026)
+﻿# 3.12.18 Alpha 2 (23-DEC-2026)
  - fixed - (forever) issue with keyring
 
 # 3.12.18 Alpha 1 (22-DEC-2026)
